@@ -1,2 +1,2 @@
-Ajbar, Walid, EMAIL TO ADD
-De Leusse, Arthur, EMAIL TO ADD
+Ajbar, Walid, walid.ajbar@student-cs.fr
+De Leusse, Arthur, arthur.de-leusse@student-cs.fr
